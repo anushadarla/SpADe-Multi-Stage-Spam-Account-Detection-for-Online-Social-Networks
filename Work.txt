@@ -1,0 +1,17 @@
+SpADe Multi-Stage Spam Account Detection for Online Social Networks
+
+
+
+IEEE Transactions on Dependable and Secure Computing,Volume:20,Issue:4,Issue Date:01.July-Aug.2023
+
+Fid	
+url	
+is_spam	
+followers_count	
+favourites_count	
+rating
+
+
+
+
+Account Group Chain
